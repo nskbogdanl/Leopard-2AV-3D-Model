@@ -2,7 +2,7 @@
 
 This is a full-scale 3D model of the Leopard 2AV main battle tank, currently a work in progress.
 
-The model was created in КОМПАС-3D, an engineering-oriented CAD software rather than a traditional 3D art tool like Blender.
+The model was created in KOMPAS-3D, an engineering-oriented CAD software rather than a traditional 3D art tool like Blender.
 
 ## 3D Model Viewer
 
