@@ -35,3 +35,8 @@ As the project evolved, the scope increased, which led to inconsistencies betwee
 - This is due to:
   - High complexity of accurate reconstruction  
   - Limited availability of reliable reference blueprints  
+
+## Author
+
+Bogdan Lomp  
+GitHub: [Leopard-2AV-3D-Model](https://github.com/nskbogdanl/Leopard-2AV-3D-Model)
